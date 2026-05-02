@@ -80,7 +80,7 @@ MBLNR	49000000
 ---
 
 📊 Sample Output
-<img width="650" height="600" alt="image" src="https://github.com/user-attachments/assets/6bbb05a9-391f-4184-bddc-6413ae62b3a3" />
+<img width="750" height="400" alt="image" src="https://github.com/user-attachments/assets/6bbb05a9-391f-4184-bddc-6413ae62b3a3" />
 
 ---
 
